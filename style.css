@@ -1,0 +1,25 @@
+h3 {
+  color: lightpink;
+}
+h1{
+  text-align: center;
+    color: hotpink;
+}
+
+h4 {
+  color: lightskyblue;
+}
+h4{
+  text-align: center;
+    color: lightskyblue;
+}
+body{
+  background-color:lavenderblush;
+}
+
+.layout {
+  width: 100%;
+
+  display: flex;
+  gap: 16px;
+}
